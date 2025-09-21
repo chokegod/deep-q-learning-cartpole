@@ -19,7 +19,7 @@ I did not build the code entirely from scratch — instead, I focused on **ident
 - Training curve shows smooth improvement over episodes
 
 <p align="center">
-  <img src="GIFdqn.gif" width="500"/>
+  <img src="./GIFdqn.gif" width="500"/>
   <br>
   <em>dqn agent balancing the CartPole</em>
 </p>
